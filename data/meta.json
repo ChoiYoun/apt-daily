@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-12-08T06:56:43.029073",
-  "target_date": "2026-12-08",
-  "cutoff_date": "2026-12-02",
-  "trades_collected": 2323,
-  "rents_collected": 6424,
-  "trades_inserted": 1274,
-  "rents_inserted": 3124,
+  "last_updated": "2026-12-09T05:12:48.934897",
+  "target_date": "2026-12-09",
+  "cutoff_date": "2026-12-03",
+  "trades_collected": 2463,
+  "rents_collected": 7340,
+  "trades_inserted": 655,
+  "rents_inserted": 2228,
   "ai_analyses_generated": 1,
   "db_summary": {
-    "trade_count": 2312,
-    "rent_count": 6304,
+    "trade_count": 2441,
+    "rent_count": 7188,
     "trade_date_range": [
-      "2026-12-02",
-      "2026-12-07"
+      "2026-12-03",
+      "2026-12-08"
     ],
     "rent_date_range": [
-      "2026-12-02",
-      "2026-12-07"
+      "2026-12-03",
+      "2026-12-08"
     ]
   }
 }
